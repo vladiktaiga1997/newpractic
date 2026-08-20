@@ -1,0 +1,2 @@
+# newpractic
+изучение работы github
